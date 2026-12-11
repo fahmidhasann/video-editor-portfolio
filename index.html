@@ -3,233 +3,239 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fahmid Hasan — Video Editor</title>
-    <meta name="description" content="Fahmid Hasan is a video editor crafting short films, campus films and short-form client reels with rhythm, mood and clarity.">
+    <title>Fahmid Hasan — Studio: films, reels and photographs</title>
+    <meta name="description" content="Short films, client reels, motion design, explainers in Bangla and photographs by Fahmid Hasan, a filmmaker, editor and photographer from Bangladesh.">
     <link rel="canonical" href="https://fahmidhasann.github.io/video-editor-portfolio/">
-    <meta name="theme-color" content="#f4efe6" data-light="#f4efe6" data-dim="#24211d">
-    <script src="theme.js?v=20261014"></script>
-    <meta property="og:title" content="Fahmid Hasan — Video Editor">
-    <meta property="og:description" content="Short films and client reels, cut for rhythm, mood and clarity.">
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Fahmid Hasan">
     <meta property="og:url" content="https://fahmidhasann.github.io/video-editor-portfolio/">
+    <meta property="og:title" content="Fahmid Hasan — Studio">
+    <meta property="og:description" content="Short films, client reels, motion design and photographs, shot and edited mostly by hand.">
     <meta property="og:image" content="https://fahmidhasann.github.io/video-editor-portfolio/assets/hero-portrait.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://fahmidhasann.github.io/video-editor-portfolio/assets/hero-portrait.jpg">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0b0a'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23e3ad62'%3EF%3C/text%3E%3C/svg%3E">
+    <meta name="theme-color" content="#fbfbfd" data-light="#fbfbfd" data-dim="#0b0b0c">
+    <script src="theme.js?v=20261211s"></script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101012'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23f2b45e'%3EF%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Noto+Sans+Bengali:wght@400..600&display=swap" rel="stylesheet">
     <link rel="preload" as="image" href="assets/hero-portrait.webp" type="image/webp">
-    <link rel="stylesheet" href="styles.css?v=20261016">
-    <link rel="stylesheet" href="motion.css?v=20261016">
+    <link rel="stylesheet" href="assets/brand.css?v=20261211s">
+    <link rel="stylesheet" href="studio.css?v=20261211s">
+    <script defer src="projects.js?v=20261211s"></script>
+    <script defer src="script.js?v=20261211s"></script>
+    <script defer src="assets/fx.js?v=20261211s"></script>
   </head>
-  <body>
-    <a class="skip" href="#work">Skip to work</a>
+  <body class="studio" id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="header" id="top">
-      <nav class="nav container" aria-label="Main">
-        <a href="https://fahmidhasann.github.io/" class="brand" aria-label="Fahmid Hasan, back to the hub">
-          <span class="brand-mark">F</span>
+    <header class="gnav gnav-static">
+      <div class="container gnav-row">
+        <a class="brand" href="https://fahmidhasann.github.io/" aria-label="Fahmid Hasan, back to the hub">
+          <span class="brand-f" aria-hidden="true">F</span>
           <span class="brand-name">Fahmid Hasan</span>
         </a>
         <nav class="worlds" aria-label="Fahmid Hasan's sites"><a class="w-hub" href="https://fahmidhasann.github.io/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg><span>Hub</span></a><a class="w-studio" href="https://fahmidhasann.github.io/video-editor-portfolio/" aria-current="page"><span class="w-dot" aria-hidden="true"></span><span>Studio</span></a><a class="w-lab" href="https://fahmidhasann.github.io/lab/"><span class="w-dot" aria-hidden="true"></span><span>Lab</span></a></nav>
-        <ul class="nav-links" id="navMenu">
-          <li><a href="#work">Films</a></li>
-          <li><a href="#motion">Motion</a></li>
-          <li><a href="#explainers">Explainers</a></li>
-          <li><a href="#reels">Reels</a></li>
-          <li><a href="#photos">Photos</a></li>
-          <li><a href="#about">About</a></li>
-          <li class="nav-cta-mobile"><a href="#contact">Contact</a></li>
-        </ul>
-        <a href="#contact" class="btn btn-small nav-cta">Let's talk</a>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Dim theme" title="Switch to dim theme"><svg class="tt-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg><svg class="tt-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M21.4 12h-2.1M4.7 12H2.6M18.6 5.4l-1.5 1.5M6.9 17.1l-1.5 1.5M18.6 18.6l-1.5-1.5M6.9 6.9 5.4 5.4"/></svg></button>
-        <button class="nav-toggle" id="navToggle" type="button" aria-controls="navMenu" aria-expanded="false" aria-label="Open menu">
-          <span></span><span></span>
-        </button>
-      </nav>
+        <div class="gnav-end">
+          <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Dim theme" title="Switch to dim theme"><svg class="tt-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg><svg class="tt-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M21.4 12h-2.1M4.7 12H2.6M18.6 5.4l-1.5 1.5M6.9 17.1l-1.5 1.5M18.6 18.6l-1.5-1.5M6.9 6.9 5.4 5.4"/></svg></button>
+        </div>
+      </div>
     </header>
 
-    <main>
-      <!-- HERO -->
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-glow" aria-hidden="true"></div>
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span>Fahmid Hasan · Video Editor</p>
-            <h1 id="hero-title" class="hero-title reveal">Ideas, <em>in motion.</em></h1>
-            <p class="hero-lede reveal">I turn raw moments into stories worth watching.</p>
-            <div class="hero-actions reveal">
-              <a href="#work" class="btn btn-primary">See the work
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </a>
-              <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    <!-- Local nav: sticks once the global bar scrolls away -->
+    <div class="lnav" id="lnav">
+      <div class="container lnav-row">
+        <a class="lnav-title" href="#top" data-to-top>Studio</a>
+        <nav class="lnav-menu" id="navMenu" aria-label="Sections">
+          <ul>
+            <li><a href="#work">Films</a></li>
+            <li><a href="#motion">Motion</a></li>
+            <li><a href="#explainers">Explainers</a></li>
+            <li><a href="#reels">Reels</a></li>
+            <li><a href="#photos">Photos</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </nav>
+        <div class="lnav-end">
+          <button class="lnav-toggle" id="navToggle" type="button" aria-controls="navMenu" aria-expanded="false" aria-label="Open sections menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <a class="btn btn-small" href="#contact">Say hello</a>
+        </div>
+      </div>
+    </div>
+
+    <main id="main" tabindex="-1">
+
+      <!-- Hero -->
+      <section class="s-hero" aria-labelledby="hero-title">
+        <div class="container s-hero-grid">
+          <div>
+            <p class="eyebrow" data-reveal>Fahmid Hasan&rsquo;s Studio</p>
+            <h1 id="hero-title" class="display s-hero-title" data-reveal="lines">The edit is where<br>the story is found.</h1>
+            <p class="s-hero-lead" data-reveal data-d="3">Short films, client reels, motion design and photographs, shot and edited mostly by hand.</p>
+            <div class="s-hero-actions" data-reveal data-d="4">
+              <a class="btn" href="#work">Watch the films</a>
+              <a class="btn btn-quiet" href="#contact">Say hello</a>
             </div>
           </div>
-
-          <figure class="hero-figure reveal">
-            <div class="hero-frame">
+          <figure class="s-portrait" data-reveal="zoom" data-d="1">
+            <span class="s-portrait-frame">
               <picture>
                 <source srcset="assets/hero-portrait.webp" type="image/webp">
-                <img src="assets/hero-portrait.jpg" alt="Fahmid Hasan framing a shot on his phone at golden hour" width="1086" height="1448" fetchpriority="high" decoding="async">
+                <img data-parallax="0.04" src="assets/hero-portrait.jpg" alt="Fahmid Hasan framing a shot on his phone at golden hour" width="1086" height="1448" fetchpriority="high" decoding="async">
               </picture>
-              <span class="corner tl" aria-hidden="true"></span>
-              <span class="corner tr" aria-hidden="true"></span>
-              <span class="corner bl" aria-hidden="true"></span>
-              <span class="corner br" aria-hidden="true"></span>
-              <span class="rec" aria-hidden="true"><i></i>REC</span>
-            </div>
-            <figcaption class="hero-caption">
-              <span>Behind the lens</span>
-              <span class="mono">Golden hour</span>
-            </figcaption>
+            </span>
+            <figcaption><span>Behind the lens</span><span>Golden hour</span></figcaption>
           </figure>
         </div>
       </section>
 
-      <!-- FILMS -->
-      <section id="work" class="section" aria-labelledby="work-title">
+      <!-- Films -->
+      <section class="s-section" id="work" aria-labelledby="work-title">
         <div class="container">
-          <header class="section-head reveal">
-            <p class="kicker">01 — Selected films</p>
-            <h2 id="work-title" class="section-title">Personal <em>projects</em></h2>
-            <p class="section-sub">Self-directed films where I shape the story from first cut to final grade.</p>
+          <header class="s-head">
+            <p class="eyebrow" data-reveal>Films</p>
+            <h2 id="work-title" class="headline" data-reveal="lines">Stories of<br>my own.</h2>
+            <p class="lead" data-reveal data-d="2">Self-directed films. I shape each one from the first cut to the final grade.</p>
           </header>
           <div class="films" id="films"></div>
         </div>
       </section>
 
-      <!-- MOTION -->
-      <section id="motion" class="section section-alt" aria-labelledby="motion-title">
+      <!-- Motion -->
+      <section class="s-section band" id="motion" aria-labelledby="motion-title">
         <div class="container">
-          <header class="section-head reveal">
-            <p class="kicker">02 — Motion design</p>
-            <h2 id="motion-title" class="section-title">Brands, <em>animated</em></h2>
-            <p class="section-sub">Type, data and interface brought to life for brands and products.</p>
+          <header class="s-head">
+            <p class="eyebrow" data-reveal>Motion design</p>
+            <h2 id="motion-title" class="headline" data-reveal="lines">Small films<br>for brands.</h2>
+            <p class="lead" data-reveal data-d="2">Type, data and interface, animated for brands and products.</p>
           </header>
-          <div class="motion-grid" id="motion-grid"></div>
+          <div class="films" id="motion-grid"></div>
         </div>
       </section>
 
-      <!-- EXPLAINERS -->
-      <section id="explainers" class="section" aria-labelledby="explainers-title">
+      <!-- Explainers -->
+      <section class="s-section" id="explainers" aria-labelledby="explainers-title">
         <div class="container">
-          <header class="section-head reveal">
-            <p class="kicker">03 — Explainers</p>
-            <h2 id="explainers-title" class="section-title">Big ideas, <em>made simple</em></h2>
-            <p class="section-sub">Science, AI and tech in Bangla, written, hosted and edited by me.</p>
+          <header class="s-head">
+            <p class="eyebrow" data-reveal>Explainers</p>
+            <h2 id="explainers-title" class="headline" data-reveal="lines">How things work,<br>in Bangla.</h2>
+            <p class="lead" data-reveal data-d="2">Science, AI and technology. I write, present and edit each one.</p>
           </header>
-          <div class="explainer-grid" id="explainer-grid"></div>
+          <div class="explainers" id="explainer-grid"></div>
         </div>
       </section>
 
-      <!-- REELS -->
-      <section id="reels" class="section section-alt" aria-labelledby="reels-title">
+      <!-- Reels -->
+      <section class="s-section band" id="reels" aria-labelledby="reels-title">
         <div class="container">
-          <header class="section-head section-head-row reveal">
-            <div>
-              <p class="kicker">04 — Client work</p>
-              <h2 id="reels-title" class="section-title">Short-form <em>reels</em></h2>
-              <p class="section-sub">Built for the scroll: a strong hook, tight pacing, a clear message.</p>
+          <header class="s-head">
+            <p class="eyebrow" data-reveal>Client work</p>
+            <h2 id="reels-title" class="headline" data-reveal="lines">Short, and<br>to the point.</h2>
+            <p class="lead" data-reveal data-d="2">Reels for social media, each built around one clear message.</p>
+          </header>
+          <div class="subhead" data-reveal>
+            <p class="subhead-title">Reels <span>for Sajjad Hossain Snigdho</span></p>
+            <div class="paddles" data-rail-controls="reels">
+              <button type="button" class="paddle" data-dir="-1" aria-label="Previous reels"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+              <button type="button" class="paddle" data-dir="1" aria-label="Next reels"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
             </div>
-            <div class="reel-controls" aria-label="Scroll reels">
-              <button type="button" class="icon-btn" data-scroll="-1" aria-label="Previous reels">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
-              </button>
-              <button type="button" class="icon-btn" data-scroll="1" aria-label="Next reels">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-              </button>
-            </div>
-          </header>
+          </div>
         </div>
-        <div class="reels-track" id="reels-track" tabindex="0" aria-label="Client reels"></div>
+        <ul class="rail" id="reels-track" data-rail="reels" aria-label="Client reels" data-reveal="fade"></ul>
       </section>
 
-      <!-- PHOTOGRAPHY -->
-      <section id="photos" class="section" aria-labelledby="photos-title">
+      <!-- Photography -->
+      <section class="s-section" id="photos" aria-labelledby="photos-title">
         <div class="container">
-          <header class="section-head reveal">
-            <p class="kicker">05 — Photography</p>
-            <h2 id="photos-title" class="section-title">Still <em>frames</em></h2>
-            <p class="section-sub">Moments I stopped for.</p>
+          <header class="s-head">
+            <p class="eyebrow" data-reveal>Photography</p>
+            <h2 id="photos-title" class="headline" data-reveal>Still frames.</h2>
+            <p class="lead" data-reveal data-d="2">Moments I stopped for.</p>
           </header>
           <div class="photo-grid" id="photo-grid"></div>
         </div>
       </section>
 
-      <!-- ABOUT -->
-      <section id="about" class="section" aria-labelledby="about-title">
+      <!-- About -->
+      <section class="s-section band" id="about" aria-labelledby="about-title">
         <div class="container about-grid">
-          <div class="reveal">
-            <p class="kicker">06 — Approach</p>
-            <h2 id="about-title" class="section-title">The edit is where the <em>story</em> is found.</h2>
+          <div class="about-head">
+            <p class="eyebrow" data-reveal>How I work</p>
+            <h2 id="about-title" class="headline" data-reveal="lines">The small<br>decisions.</h2>
           </div>
-          <div class="about-body reveal">
-            <p>
-              I care about the small decisions viewers never notice but always feel: when a cut lands,
-              how long a shot breathes, where the music drops. The goal is always
-              clear, honest storytelling that keeps people watching.
-            </p>
-
+          <div class="about-body" data-reveal data-d="2">
+            <p>Most of editing is small decisions: when a cut lands, how long a shot is allowed to breathe, where the music drops. Viewers rarely notice them, but they feel them.</p>
+            <p>I try to get those right, and to keep the story clear and honest, so that people want to keep watching.</p>
           </div>
         </div>
       </section>
 
-      <!-- CONTACT -->
-      <section id="contact" class="section contact" aria-labelledby="contact-title">
-        <div class="container contact-inner reveal">
-          <p class="kicker">07 — Contact</p>
-          <h2 id="contact-title" class="contact-title">Have a story to <em>tell?</em></h2>
-          <p class="section-sub">Available for project-based editing. Send the brief, the deadline and the tone you're after.</p>
-          <a class="contact-mail" href="mailto:fahmidhasantaohid@gmail.com">
-            fahmidhasantaohid@gmail.com
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
-          </a>
+      <!-- Contact -->
+      <section class="s-section s-contact" id="contact" aria-labelledby="contact-title">
+        <div class="container s-contact-inner">
+          <p class="eyebrow" data-reveal>Contact</p>
+          <h2 id="contact-title" class="headline" data-reveal>Have a story to tell?</h2>
+          <p class="lead" data-reveal data-d="1">I&rsquo;m available for project-based editing. Send the brief, the deadline and the tone you&rsquo;re after.</p>
+          <div class="s-contact-actions" data-reveal data-d="2">
+            <a class="btn" href="mailto:fahmidhasantaohid@gmail.com">Email me</a>
+            <a class="more" href="https://fahmidhasann.github.io/assets/fahmid-hasan-cv.pdf" download="Fahmid-Hasan-CV.pdf" type="application/pdf">Download CV</a>
+          </div>
+          <p class="s-contact-mail" data-reveal data-d="3"><a href="mailto:fahmidhasantaohid@gmail.com">fahmidhasantaohid@gmail.com</a></p>
         </div>
       </section>
     </main>
 
-    <footer class="footer">
-      <div class="container footer-inner">
-        <p>© <span id="year">2026</span> Fahmid Hasan</p>
-        <a class="footer-world" href="https://fahmidhasann.github.io/lab/">The other side: <em>the Lab</em> →</a>
-        <a href="#top">Back to top ↑</a>
+    <footer class="studio-foot">
+      <div class="container">
+        <a class="foot-world" href="https://fahmidhasann.github.io/lab/">
+          <span class="foot-world-kicker"><span class="door-dot" aria-hidden="true"></span>The other side</span>
+          <span class="foot-world-title">Visit the Lab</span>
+          <span class="foot-world-sub">Tools for farmers and lessons on AI in Bangla.</span>
+          <span class="foot-world-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="foot">
+        <div class="container foot-row">
+          <p>&copy; <span id="year">2026</span> Fahmid Hasan Taohid</p>
+          <nav class="foot-links" aria-label="Footer">
+            <a href="#top" data-to-top>Back to top</a>
+            <a href="https://fahmidhasann.github.io/">Hub</a>
+            <a href="https://www.instagram.com/fahmid_hasann/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.facebook.com/fahmiddhasann" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.linkedin.com/in/fahmid-hasan-taohid/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </nav>
+        </div>
       </div>
     </footer>
 
-    <!-- PLAYER -->
-    <div class="player" id="player" role="dialog" aria-modal="true" aria-label="Video player" hidden>
+    <!-- Video player -->
+    <div class="player" id="player" role="dialog" aria-modal="true" aria-labelledby="playerTitle" hidden>
       <div class="player-backdrop" data-close></div>
       <div class="player-box">
         <div class="player-bar">
-          <div>
+          <div class="player-meta">
             <p class="player-cat" id="playerCat"></p>
-            <h3 class="player-title" id="playerTitle"></h3>
+            <h2 class="player-title" id="playerTitle"></h2>
           </div>
           <div class="player-actions">
-            <a class="player-link" id="playerLink" href="#" target="_blank" rel="noopener noreferrer">Watch on Facebook ↗</a>
-            <button type="button" class="icon-btn" data-close aria-label="Close player">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-            </button>
+            <a class="player-link" id="playerLink" href="#" target="_blank" rel="noopener noreferrer">Watch on Facebook</a>
+            <button type="button" class="round-btn" data-close aria-label="Close player"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
           </div>
         </div>
         <div class="player-stage" id="playerStage">
           <video id="playerVideo" controls playsinline webkit-playsinline preload="metadata"></video>
-          <p class="player-fallback">This video couldn't load here. Use “Watch on Facebook” above.</p>
+          <p class="player-fallback">This video didn&rsquo;t load here. You can watch it on Facebook instead.</p>
         </div>
       </div>
     </div>
 
-    <!-- PHOTO VIEWER -->
+    <!-- Photo viewer -->
     <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
-      <button type="button" class="viewer-btn viewer-close icon-btn" data-vclose aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-      <button type="button" class="viewer-btn viewer-prev icon-btn" data-vstep="-1" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-      <figure class="viewer-fig"><img id="viewerImg" alt=""><figcaption class="mono" id="viewerCount"></figcaption></figure>
-      <button type="button" class="viewer-btn viewer-next icon-btn" data-vstep="1" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button type="button" class="round-btn viewer-close" data-vclose aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <button type="button" class="round-btn viewer-prev" data-vstep="-1" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <figure class="viewer-fig"><img id="viewerImg" alt=""><figcaption id="viewerCount"></figcaption></figure>
+      <button type="button" class="round-btn viewer-next" data-vstep="1" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
-
-    <script src="projects.js?v=20261016"></script>
-    <script src="script.js?v=20261016"></script>
-    <script src="motion.js?v=20261014c"></script>
   </body>
 </html>

@@ -14,8 +14,8 @@ window.PORTFOLIO = {
   films: [
     {
       title: "BAU — The Way You've Never Seen It",
-      category: "Campus Film",
-      description: "Bangladesh Agricultural University, showcased like never before.",
+      category: "Campus film",
+      description: "Bangladesh Agricultural University, where I studied, filmed the way most people never get to see it.",
       image: "assets/project_1.jpg",
       preview: "assets/video/film1-preview.mp4",
       video: "assets/video/film1/master.m3u8",
@@ -23,8 +23,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Bivrom",
-      category: "Short Film",
-      description: "A cinematic exploration of life's complexities and choices.",
+      category: "Short film",
+      description: "A short film about the choices life puts in front of us.",
       image: "assets/project_2.jpg",
       preview: "assets/video/film2-preview.mp4",
       video: "assets/video/film2/master.m3u8",
@@ -32,8 +32,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Shimul",
-      category: "AI Short Film",
-      description: "A 78-second narrative, storyboarded and generated with Google Flow.",
+      category: "AI short film",
+      description: "A 78-second story. I storyboarded it, then generated the shots with Google Flow.",
       image: "assets/project_4.jpg",
       preview: "assets/video/film4-preview.mp4",
       video: "assets/video/film4/master.m3u8",
@@ -41,8 +41,8 @@ window.PORTFOLIO = {
     },
     {
       title: "Algorithm of Life",
-      category: "Short Film",
-      description: "Your choices define your life's algorithm.",
+      category: "Short film",
+      description: "The choices we make, one after another, write the algorithm of a life.",
       image: "assets/project_3.jpg",
       preview: "assets/video/film3-preview.mp4",
       video: "assets/video/film3/master.m3u8",
@@ -50,8 +50,8 @@ window.PORTFOLIO = {
     },
     {
       title: "বিশ্বস্ত মরীচিকা",
-      category: "AI Short Film",
-      description: "A narrative AI film about trust, perception, and reality.",
+      category: "AI short film",
+      description: "A story about trust, and about how far we can believe what we see.",
       image: "assets/project_5.jpg",
       preview: "assets/video/film5-preview.mp4",
       video: "assets/video/film5/master.m3u8",
@@ -62,8 +62,8 @@ window.PORTFOLIO = {
   motion: [
     {
       title: "Onnoy — Connecting Necessary Dots",
-      category: "Brand Film · Bangla",
-      description: "A youth-led education initiative, told through type, data and motion.",
+      category: "Brand film · Bangla",
+      description: "The story of a youth-led education initiative, told in type and data.",
       image: "assets/motion/onnoy.jpg",
       preview: "assets/video/motion1-preview.mp4",
       video: "assets/video/motion1/master.m3u8",
@@ -71,7 +71,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Craftly — In One Video",
-      category: "Product Explainer",
+      category: "Product explainer",
       description: "Workspace, Robot and Cloud, explained in 45 seconds.",
       image: "assets/motion/craftly.jpg",
       preview: "assets/video/motion2-preview.mp4",
@@ -150,7 +150,7 @@ window.PORTFOLIO = {
     },
     {
       title: "How Neural Networks Learn",
-      description: "How a machine learns to think, from Face ID to ChatGPT.",
+      description: "How a machine learns, from Face ID to ChatGPT.",
       category: "AI",
       wide: true,
       image: "assets/explainers/ex4.jpg",
