@@ -369,7 +369,7 @@ video.preview::-webkit-media-controls { display: none !important; }
   .card-feature { display: flex; }
   .card-feature .card-media { aspect-ratio: 16 / 9; border-radius: var(--r); }
   .card-feature .card-media::after { display: none; }
-  .card-feature .card-body { padding: 18px 4px 0; color: inherit; pointer-events: auto; }
+  .card-feature .card-body { align-self: stretch; padding: 18px 4px 0; color: inherit; pointer-events: auto; }
   .card-feature .card-cat { color: var(--accent); }
   .card-feature .card-title { font-size: clamp(26px, 7vw, 32px); }
   .card-feature .card-desc { color: var(--muted); font-size: 16px; }
